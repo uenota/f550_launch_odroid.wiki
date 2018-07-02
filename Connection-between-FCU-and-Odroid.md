@@ -1,4 +1,4 @@
-Now FCU and Odroid are connected with USB to use mavros and GCS at the same time.
+Now FCU and Odroid are connected with USB to use mavros and QGC at the same time.
 
 ### USB
 You have to change the parameter named "[CBRK_USB_CHK](https://docs.px4.io/en/advanced_config/parameter_reference.html#circuit-breaker)" in QGroundControl.
