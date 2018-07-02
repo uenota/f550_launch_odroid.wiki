@@ -6,14 +6,14 @@ This wiki provides brief descriptions of launch files and setup instructions.
   Launch USB camera
 
 ### FCU/GCS
-- mavros_odroid.launch
+- mavros_odroid.launch  
   For MAVROS launched on remote SBC(Odroid-XU4) mounted on F550
-- mavros_gcs.launch
+- mavros_gcs.launch  
   For MAVROS launched on the computer running GCS(QGC) software
 
 ### Mapping
 - hector_mapping/mapping_default.launch  
-  For hector mapping node
+  For [hector_mapping](http://wiki.ros.org/hector_mapping) node
 
 ### Others
 - f550.launch  
