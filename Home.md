@@ -12,7 +12,7 @@ This wiki provides brief descriptions of launch files and setup instructions.
   For MAVROS launched on the computer running GCS(QGC) software
 
 ### Mapping
-- hector_mapping/mapping_default.launch  
+- hector_mapping/[mapping_default.launch](https://github.com/uenota/f550_launch_odroid/wiki/mapping_default.launch)  
   For [hector_mapping](http://wiki.ros.org/hector_mapping) node
 
 ### Others
