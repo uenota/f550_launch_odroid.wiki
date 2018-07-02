@@ -41,3 +41,7 @@ F550 equips the following hardware.
 - Logicool C270
 - Garmin Lidar Lite v3
 - Here+ GNSS
+
+### GCS
+We use QGroundControl(QGC) and the contents of this wiki assume that the readers use QGC.
+In this wiki, sometimes the word "GCS" or "Ground Control Station" means the machine where QGC is installed. 
