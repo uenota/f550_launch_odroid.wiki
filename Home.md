@@ -33,6 +33,9 @@ F550 equips the following hardware.
 ### FCU
 - Pixhawk2.1
 
+#### Firmware
+- PX4
+
 ### Sensor
 - Hokuyo UST-10LX
 - Logicool C270
